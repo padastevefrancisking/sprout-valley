@@ -1,0 +1,77 @@
+# Player Walk State
+extends State
+
+@export var actor: Player
+@export var sprite: AnimatedSprite2D
+@export var speed: float = 100
+
+var faced_direction: Vector2
+var primary_direction: Vector2 = Vector2.DOWN
+var has_primary: bool = false
+
+var _movement: Vector2
+
+
+func _on_physics_process(_delta: float) -> void:
+	_movement = GameInputEvents.movement_input()
+	
+	# Stays here
+	if _movement != Vector2.ZERO:
+		_determine_direction()
+	# Place on Movement Component
+	_apply_physics()
+	# Place on Animation Component
+	_play_walk_animation()
+
+func _on_next_transitions() -> void:
+	if not GameInputEvents.is_movement_input():
+		transition.emit(Strings.STATE_IDLE)
+	
+	if actor.current_tool == DataTypes.Tools.AxeWood and GameInputEvents.use_tool():
+		transition.emit(Strings.STATE_AXE)
+	elif actor.current_tool == DataTypes.Tools.TillGround and GameInputEvents.use_tool():
+		transition.emit(Strings.STATE_TILL)
+	elif actor.current_tool == DataTypes.Tools.WaterCrops and GameInputEvents.use_tool():
+		transition.emit(Strings.STATE_WATER)
+
+func _on_exit() -> void:
+	has_primary = false
+
+func _determine_direction() -> void:
+	if not has_primary:
+		if _movement.x != 0:
+			primary_direction = Vector2(sign(_movement.x), 0)
+		else:
+			primary_direction = Vector2(0, sign(_movement.y))
+			
+		has_primary = true
+		
+	else:
+		if _movement.x != 0  and _movement.y == 0:
+			primary_direction = Vector2(sign(_movement.x), 0)
+		elif _movement.x == 0 and _movement.y != 0:
+			primary_direction = Vector2(0, sign(_movement.y))
+			
+	if primary_direction.x != 0 and _movement.y != 0:
+		faced_direction = Vector2(0, sign(_movement.y))
+	elif primary_direction.y != 0 and _movement.x != 0:
+		faced_direction = Vector2(sign(_movement.x), 0)
+	else:
+		faced_direction = primary_direction
+	
+	actor.direction = faced_direction
+
+func _apply_physics() -> void:
+	actor.velocity = actor.direction * speed
+	actor.move_and_slide()
+	
+func _play_walk_animation() -> void:
+	match actor.direction:
+		Vector2.UP:
+			sprite.play(Strings.ANIM_WALK_UP)
+		Vector2.LEFT:
+			sprite.play(Strings.ANIM_WALK_LEFT)
+		Vector2.RIGHT:
+			sprite.play(Strings.ANIM_WALK_RIGHT)
+		_:
+			sprite.play(Strings.ANIM_WALK_DOWN)

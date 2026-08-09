@@ -1,0 +1,23 @@
+[gd_resource type="Theme" format=3 uid="uid://l887ujbjfp1m"]
+
+[ext_resource type="FontFile" uid="uid://dueutu58qo8i0" path="res://Assets/Fonts/pixelFont-7-8x14-sproutLands.ttf" id="1_3y02v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f21l1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3y02v"]
+
+[resource]
+default_font = ExtResource("1_3y02v")
+default_font_size = 30
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0.621685, 0.3806259, 0.04185714, 1)
+Button/constants/outline_size = 4
+Button/font_sizes/font_size = 27
+Button/styles/hover = SubResource("StyleBoxEmpty_f21l1")
+Button/styles/normal = SubResource("StyleBoxEmpty_3y02v")
+Label/font_sizes/font_size = 25
+MarginContainer/constants/margin_right = 50
+RichTextLabel/colors/font_outline_color = Color(0.56078434, 0.2509804, 0.043137256, 1)
+RichTextLabel/constants/outline_size = 4
+RichTextLabel/font_sizes/bold_font_size = 25
+RichTextLabel/font_sizes/normal_font_size = 25

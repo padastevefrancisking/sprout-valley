@@ -1,0 +1,14 @@
+Node
+CollisionShape2D
+AnimatedSprite2D
+CharacterBody2D
+Button
+CanvasLayer
+Panel
+MarginContainer
+BoxContainer
+VBoxContainer
+Control
+TileMapLayer
+Node2D
+TextureButton
