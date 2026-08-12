@@ -33,7 +33,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		push_error(Errors.CURRENT_STATE_EMPTY)
 
-func transition_to(state_name: String, data: Dictionary = {}) -> void:
+func transition_to(state_name: String) -> void:
 	if current_state_name == state_name.to_lower():
 		return
 
@@ -44,7 +44,7 @@ func transition_to(state_name: String, data: Dictionary = {}) -> void:
 	if current_state:
 		current_state._on_exit()
 	
-	new_state._on_enter(data)
+	new_state._on_enter()
 	current_state = new_state
 	current_state_name = new_state.name.to_lower()
 	

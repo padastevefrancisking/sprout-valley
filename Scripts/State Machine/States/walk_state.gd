@@ -35,7 +35,7 @@ func _on_next_transitions() -> void:
 	elif actor.current_tool == DataTypes.Tools.WaterCrops and GameInputEvents.use_tool():
 		transition.emit(Strings.STATE_WATER)
 
-func _on_enter(data: Dictionary = {}) -> void:
+func _on_enter() -> void:
 	next_direction = Vector2.ZERO
 	pass
 

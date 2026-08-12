@@ -8,7 +8,7 @@ func _on_next_transitions() -> void:
 	if !sprite.is_playing():
 		transition.emit(Strings.STATE_IDLE)
 
-func _on_enter(data: Dictionary = {}) -> void:
+func _on_enter() -> void:
 	_play_chopping_animation()
 
 func _play_chopping_animation() -> void:
