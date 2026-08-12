@@ -5,3 +5,5 @@ res://Resources/Tilesets/Plants and Decor.tres
 res://Resources/Player/sprites.tres
 res://Scenes/Houses/Door.tscn
 res://Scripts/Components/door.gd
+res://Scripts/State Machine/States/walk_state.gd
+res://Scenes/Farm.tscn
