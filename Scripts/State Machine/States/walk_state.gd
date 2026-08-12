@@ -9,6 +9,7 @@ var faced_direction: Vector2
 var primary_direction: Vector2 = Vector2.DOWN
 var has_primary: bool = false
 
+var next_direction: Vector2 = Vector2.ZERO
 var _movement: Vector2
 
 
@@ -34,9 +35,14 @@ func _on_next_transitions() -> void:
 	elif actor.current_tool == DataTypes.Tools.WaterCrops and GameInputEvents.use_tool():
 		transition.emit(Strings.STATE_WATER)
 
+func _on_enter(data: Dictionary = {}) -> void:
+	next_direction = Vector2.ZERO
+	pass
+
 func _on_exit() -> void:
 	has_primary = false
 
+#region Helper Functions
 func _determine_direction() -> void:
 	if not has_primary:
 		if _movement.x != 0:
@@ -75,3 +81,4 @@ func _play_walk_animation() -> void:
 			sprite.play(Strings.ANIM_WALK_RIGHT)
 		_:
 			sprite.play(Strings.ANIM_WALK_DOWN)
+#endregion
