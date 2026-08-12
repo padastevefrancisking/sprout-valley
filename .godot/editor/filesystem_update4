@@ -15,3 +15,4 @@ res://Scripts/State Machine/state_machine.gd
 res://Scripts/State Machine/States/till_state.gd
 res://Scripts/State Machine/States/water_state.gd
 res://Scripts/State Machine/States/axe_state.gd
+res://Resources/Constants/Numbers.gd

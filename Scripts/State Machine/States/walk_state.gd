@@ -9,9 +9,12 @@ var faced_direction: Vector2
 var primary_direction: Vector2 = Vector2.DOWN
 var has_primary: bool = false
 
-var next_direction: Vector2 = Vector2.ZERO
-var _movement: Vector2
+var direction_queue: Array[Vector2] = []
+var target_coordinate: Vector2
+var tween: Tween
 
+var _movement: Vector2
+var magnitude_threshold: float = 0.5
 
 func _on_physics_process(_delta: float) -> void:
 	_movement = GameInputEvents.movement_input()
@@ -36,8 +39,8 @@ func _on_next_transitions() -> void:
 		transition.emit(Strings.STATE_WATER)
 
 func _on_enter() -> void:
-	next_direction = Vector2.ZERO
-	pass
+	direction_queue.clear()
+	target_coordinate = Vector2.ZERO
 
 func _on_exit() -> void:
 	has_primary = false
@@ -68,11 +71,27 @@ func _determine_direction() -> void:
 	actor.direction = faced_direction
 
 func _apply_physics() -> void:
-	actor.velocity = actor.direction * speed
-	actor.move_and_slide()
+	if not target_coordinate == Vector2.ZERO:
+		return
+	
+	target_coordinate = actor.position
+	match actor.direction:
+		Vector2.UP:
+			target_coordinate += Vector2.UP * Numbers.PIXEL_SIZE
+		Vector2.DOWN:
+			target_coordinate += Vector2.DOWN * Numbers.PIXEL_SIZE
+		Vector2.LEFT:
+			target_coordinate += Vector2.LEFT * Numbers.PIXEL_SIZE
+		Vector2.RIGHT:
+			target_coordinate += Vector2.RIGHT * Numbers.PIXEL_SIZE
+		_:
+			pass
+	
+	_move_player(target_coordinate)
 	
 func _play_walk_animation() -> void:
-	match actor.direction:
+	var direction = (target_coordinate - actor.position).normalized()
+	match direction:
 		Vector2.UP:
 			sprite.play(Strings.ANIM_WALK_UP)
 		Vector2.LEFT:
@@ -81,4 +100,22 @@ func _play_walk_animation() -> void:
 			sprite.play(Strings.ANIM_WALK_RIGHT)
 		_:
 			sprite.play(Strings.ANIM_WALK_DOWN)
+			
+func _move_player(coordinate: Vector2) -> void:
+	if tween and tween.is_running():
+		return
+	
+	tween = create_tween()
+	tween.set_trans(Tween.TRANS_LINEAR)
+	tween.tween_property(
+		actor,
+		"position",
+		coordinate,
+		0.225
+	)
+	
+	await tween.finished
+	
+	target_coordinate = Vector2.ZERO
+	tween = null
 #endregion
