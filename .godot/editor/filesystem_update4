@@ -1,28 +1,7 @@
-res://Entities/Player/Player.tscn
+res://Scenes/Components/InteractableComponent.tscn
 res://Resources/Tilesets/Environment.tres
-res://Resources/Tilesets/Plants and Decor.tres
 res://Resources/Tilesets/House.tres
+res://Resources/Tilesets/Plants and Decor.tres
 res://Resources/Player/sprites.tres
-res://Events/game_input_events.gd
-res://Components/State Machine/States/idle_state.gd
-res://Components/State Machine/States/state.gd
-res://Components/State Machine/States/walk_state.gd
-res://Components/State Machine/state_machine.gd
-res://Components/animation_component.gd
-res://Scenes/Components/Main Menu/Menu.tscn
-res://Scenes/Test/Test.tscn
-res://Entities/Player.tscn
-res://UI/Time and Weather/TimeAndWeatherTab.tscn
-res://Scripts/Globals/data_types.gd
-res://Scripts/Player/player.gd
-res://Resources/Constants/strings.gd
-res://Scripts/State Machine/States/walk_state.gd
-res://Resources/Constants/errors.gd
-res://Scripts/State Machine/States/idle_state.gd
-res://Scripts/State Machine/States/chopping_state.gd
-res://Scripts/State Machine/state_machine.gd
-res://Scripts/State Machine/States/chop_state.gd
-res://Scripts/Events/game_input_events.gd
-res://Scripts/State Machine/States/axe_state.gd
-res://Scripts/State Machine/States/till_state.gd
-res://Scripts/State Machine/States/water_state.gd
+res://Scenes/Houses/Door.tscn
+res://Scripts/Components/door.gd

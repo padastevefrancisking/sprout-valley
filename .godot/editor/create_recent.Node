@@ -1,6 +1,10 @@
-Node
 CollisionShape2D
+Area2D
 AnimatedSprite2D
+StaticBody2D
+TileMapLayer
+Node2D
+Node
 CharacterBody2D
 Button
 CanvasLayer
@@ -8,7 +12,3 @@ Panel
 MarginContainer
 BoxContainer
 VBoxContainer
-Control
-TileMapLayer
-Node2D
-TextureButton
