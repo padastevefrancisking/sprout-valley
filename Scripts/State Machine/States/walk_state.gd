@@ -9,12 +9,10 @@ var faced_direction: Vector2
 var primary_direction: Vector2 = Vector2.DOWN
 var has_primary: bool = false
 
-var direction_queue: Array[Vector2] = []
 var target_coordinate: Vector2
 var tween: Tween
 
 var _movement: Vector2
-var magnitude_threshold: float = 0.5
 
 func _on_physics_process(_delta: float) -> void:
 	_movement = GameInputEvents.movement_input()
@@ -39,7 +37,6 @@ func _on_next_transitions() -> void:
 		transition.emit(Strings.STATE_WATER)
 
 func _on_enter() -> void:
-	direction_queue.clear()
 	target_coordinate = Vector2.ZERO
 
 func _on_exit() -> void:
@@ -74,20 +71,8 @@ func _apply_physics() -> void:
 	if not target_coordinate == Vector2.ZERO:
 		return
 	
-	target_coordinate = actor.position
-	match actor.direction:
-		Vector2.UP:
-			target_coordinate += Vector2.UP * Numbers.PIXEL_SIZE
-		Vector2.DOWN:
-			target_coordinate += Vector2.DOWN * Numbers.PIXEL_SIZE
-		Vector2.LEFT:
-			target_coordinate += Vector2.LEFT * Numbers.PIXEL_SIZE
-		Vector2.RIGHT:
-			target_coordinate += Vector2.RIGHT * Numbers.PIXEL_SIZE
-		_:
-			pass
-	
-	_move_player(target_coordinate)
+	target_coordinate = actor.position + actor.direction * Numbers.PIXEL_SIZE
+	_move_player()
 	
 func _play_walk_animation() -> void:
 	var direction = (target_coordinate - actor.position).normalized()
@@ -101,7 +86,7 @@ func _play_walk_animation() -> void:
 		_:
 			sprite.play(Strings.ANIM_WALK_DOWN)
 			
-func _move_player(coordinate: Vector2) -> void:
+func _move_player() -> void:
 	if tween and tween.is_running():
 		return
 	
@@ -110,7 +95,7 @@ func _move_player(coordinate: Vector2) -> void:
 	tween.tween_property(
 		actor,
 		"position",
-		coordinate,
+		target_coordinate,
 		0.225
 	)
 	

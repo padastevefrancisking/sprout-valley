@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cyg17vdondcw8"]
+
+[ext_resource type="Script" uid="uid://bq7mdv7t5ps63" path="res://Scripts/Player/player.gd" id="1_8qe71"]
+[ext_resource type="SpriteFrames" uid="uid://ba6fachqun6mf" path="res://Resources/Player/sprites.tres" id="2_cyqth"]
+[ext_resource type="Script" uid="uid://dlro1u8hxvsh6" path="res://Scripts/State Machine/state_machine.gd" id="3_n5pqa"]
+[ext_resource type="Script" uid="uid://dl2dex2t5ayrh" path="res://Scripts/State Machine/States/idle_state.gd" id="4_71y7e"]
+[ext_resource type="Script" uid="uid://w3q0vopajiv5" path="res://Scripts/State Machine/States/walk_state.gd" id="5_an6q6"]
+[ext_resource type="Script" uid="uid://dfenlc0kub0px" path="res://Scripts/State Machine/States/axe_state.gd" id="6_drum4"]
+[ext_resource type="Script" uid="uid://bd2k65xbjw0im" path="res://Scripts/State Machine/States/water_state.gd" id="7_w6hej"]
+[ext_resource type="Script" uid="uid://c5qi1u4hto81p" path="res://Scripts/State Machine/States/till_state.gd" id="8_nn0oq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qe71"]
+size = Vector2(12, 15)
+
+[node name="Player" type="CharacterBody2D" unique_id=694000943]
+collision_layer = 2
+script = ExtResource("1_8qe71")
+current_tool = 2
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1872853004]
+position = Vector2(0, -8)
+sprite_frames = ExtResource("2_cyqth")
+animation = &"idle_down"
+autoplay = "idle_down"
+
+[node name="Hitbox" type="CollisionShape2D" parent="." unique_id=1584929740]
+position = Vector2(0, -7.5)
+shape = SubResource("RectangleShape2D_8qe71")
+
+[node name="StateMachine" type="Node" parent="." unique_id=803467299 node_paths=PackedStringArray("initial_state")]
+script = ExtResource("3_n5pqa")
+initial_state = NodePath("Idle")
+
+[node name="Idle" type="Node" parent="StateMachine" unique_id=703603341 node_paths=PackedStringArray("actor", "sprite")]
+script = ExtResource("4_71y7e")
+actor = NodePath("../..")
+sprite = NodePath("../../Sprite")
+
+[node name="Walk" type="Node" parent="StateMachine" unique_id=876006493 node_paths=PackedStringArray("actor", "sprite")]
+script = ExtResource("5_an6q6")
+actor = NodePath("../..")
+sprite = NodePath("../../Sprite")
+speed = null
+
+[node name="Axe" type="Node" parent="StateMachine" unique_id=446591809 node_paths=PackedStringArray("actor", "sprite")]
+script = ExtResource("6_drum4")
+actor = NodePath("../..")
+sprite = NodePath("../../Sprite")
+
+[node name="Water" type="Node" parent="StateMachine" unique_id=249506789 node_paths=PackedStringArray("actor", "sprite")]
+script = ExtResource("7_w6hej")
+actor = NodePath("../..")
+sprite = NodePath("../../Sprite")
+
+[node name="Till" type="Node" parent="StateMachine" unique_id=1389690808 node_paths=PackedStringArray("actor", "sprite")]
+script = ExtResource("8_nn0oq")
+actor = NodePath("../..")
+sprite = NodePath("../../Sprite")

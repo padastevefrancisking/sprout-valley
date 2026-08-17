@@ -1,18 +1,6 @@
-res://Scenes/Components/InteractableComponent.tscn
+res://Scripts/State Machine/States/walk_state.gd
+res://Entities/Player.tscn
 res://Resources/Tilesets/Environment.tres
+res://Resources/Player/sprites.tres
 res://Resources/Tilesets/House.tres
 res://Resources/Tilesets/Plants and Decor.tres
-res://Resources/Player/sprites.tres
-res://Scenes/Houses/Door.tscn
-res://Scripts/Components/door.gd
-res://Scripts/State Machine/States/walk_state.gd
-res://Scenes/Farm.tscn
-res://Scenes/Houses/PlayerHouse.tscn
-res://Scripts/Components/interactable_component.gd
-res://Entities/Player.tscn
-res://Scripts/State Machine/States/base_state.gd
-res://Scripts/State Machine/state_machine.gd
-res://Scripts/State Machine/States/till_state.gd
-res://Scripts/State Machine/States/water_state.gd
-res://Scripts/State Machine/States/axe_state.gd
-res://Resources/Constants/Numbers.gd

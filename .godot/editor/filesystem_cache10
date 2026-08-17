@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1786553749
+::res://::1786996534
 icon.svg::CompressedTexture2D::8086008252896589768::1782060183::1782060189::1::::<><><>0<>0<>855700700b14a36e57f66f8a2e10ea93<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1786302199::0::1::::<><><>0<>0<><>::
 ::res://Assets/::1782062926
@@ -91,36 +91,37 @@ Triangle Mouse icon 3.png::CompressedTexture2D::1578367181762092389::1782060571:
 ::res://Assets/UI/Weather/::1782060766
 Weather_Icons_smal_freel.png::CompressedTexture2D::7502620064403811534::1782060766::1782060766::1::::<><><>0<>0<>f9313cebc4e97e028ccf717b429fffe1<>res://.godot/imported/Weather_Icons_smal_freel.png-65b45989650b5139855207aca82f42bd.ctex::
 Weather_UI_Free.png::CompressedTexture2D::2861772809028356972::1782060766::1782060766::1::::<><><>0<>0<>15c2f39d0d495968f8473fab140a8815<>res://.godot/imported/Weather_UI_Free.png-9a5eb8279c91a3b80e009357aa463395.ctex::
-::res://Entities/::1786476561
-Player.tscn::PackedScene::6471396776718578301::1786476561::0::1::::<><><>0<>0<><>::uid://bq7mdv7t5ps63::::res://Scripts/Player/player.gd<>uid://ba6fachqun6mf::::res://Resources/Player/sprites.tres<>uid://dlro1u8hxvsh6::::res://Scripts/State Machine/state_machine.gd<>uid://dl2dex2t5ayrh::::res://Scripts/State Machine/States/idle_state.gd<>uid://w3q0vopajiv5::::res://Scripts/State Machine/States/walk_state.gd<>uid://dfenlc0kub0px::::res://Scripts/State Machine/States/axe_state.gd<>uid://bd2k65xbjw0im::::res://Scripts/State Machine/States/water_state.gd<>uid://c5qi1u4hto81p::::res://Scripts/State Machine/States/till_state.gd
+::res://Entities/::1786912532
+Player.tscn::PackedScene::6471396776718578301::1786912532::0::1::::<><><>0<>0<><>::uid://bq7mdv7t5ps63::::res://Scripts/Player/player.gd<>uid://ba6fachqun6mf::::res://Resources/Player/sprites.tres<>uid://dlro1u8hxvsh6::::res://Scripts/State Machine/state_machine.gd<>uid://dl2dex2t5ayrh::::res://Scripts/State Machine/States/idle_state.gd<>uid://w3q0vopajiv5::::res://Scripts/State Machine/States/walk_state.gd<>uid://dfenlc0kub0px::::res://Scripts/State Machine/States/axe_state.gd<>uid://bd2k65xbjw0im::::res://Scripts/State Machine/States/water_state.gd<>uid://c5qi1u4hto81p::::res://Scripts/State Machine/States/till_state.gd
 ::res://Resources/::1783702128
-::res://Resources/Constants/::1783879331
+::res://Resources/Constants/::1786560109
 errors.gd::GDScript::533513213042245336::1783875603::0::1::::Errors<>Node<><>0<>0<><>::
+Numbers.gd::GDScript::3115251384210233705::1786560109::0::1::::Numbers<>Node<><>0<>0<><>::
 strings.gd::GDScript::4520687316482908937::1783879331::0::1::::Strings<>Node<><>0<>0<><>::
-::res://Resources/Player/::1786553710
-sprites.tres::SpriteFrames::2450720095647358337::1786553710::0::1::::<><><>0<>0<><>::uid://cotvsyp1pt6cj::::res://Assets/Player/Basic Charakter Actions.png<>uid://i33r3g4e77ta::::res://Assets/Player/Basic Charakter Spritesheet.png
+::res://Resources/Player/::1786912215
+sprites.tres::SpriteFrames::2450720095647358337::1786912215::0::1::::<><><>0<>0<><>::uid://cotvsyp1pt6cj::::res://Assets/Player/Basic Charakter Actions.png<>uid://i33r3g4e77ta::::res://Assets/Player/Basic Charakter Spritesheet.png
 ::res://Resources/Themes/::1783105389
 sprout_valley_theme.tres::Theme::842263616496498644::1783105389::0::1::::<><><>0<>0<><>::uid://dueutu58qo8i0::::res://Assets/Fonts/pixelFont-7-8x14-sproutLands.ttf
-::res://Resources/Tilesets/::1786553749
-Environment.tres::TileSet::1648700615125201567::1786553710::0::1::::<><><>0<>0<><>::uid://cnjdilwh2tlcp::::res://Assets/Tileset/Tilled_Dirt_Wide_v2.png<>uid://cwjs7j64r0pqk::::res://Assets/Tileset/Hills.png<>uid://cgrj68o155dec::::res://Assets/Tileset/Water.png<>uid://c0dejt1mqemi2::::res://Assets/Tileset/Grass.png<>uid://bj2atkmsb7uwf::::res://Assets/Objects/Wood_Bridge.png
-House.tres::TileSet::7932582232686316957::1786553749::0::1::::<><><>0<>0<><>::uid://b55ffvfde2p1e::::res://Assets/Tileset/Wooden House.png<>uid://bq3m8tdcppe58::::res://Assets/Tileset/Wooden_House_Walls_Tilset.png<>uid://bt5hjxl1ij7j0::::res://Assets/Tileset/Wooden_House_Roof_Tilset.png<>uid://ca2rx27in1gmu::::res://Scenes/Houses/Door.tscn
-Plants and Decor.tres::TileSet::2638478664780010954::1786553710::0::1::::<><><>0<>0<><>::uid://8xinjl7uw76k::::res://Assets/Objects/Basic_Grass_Biom_things.png<>uid://yuxrusyarwuw::::res://Assets/Objects/Basic_Plants.png<>uid://dviin1o332q7y::::res://Assets/Objects/Basic_tools_and_meterials.png<>uid://wvw2k8teskf3::::res://Assets/Objects/Basic_Furniture.png<>uid://b46h8y2x6rgcv::::res://Assets/Objects/Paths.png<>uid://b7q8s21n57py7::::res://Assets/Tileset/Fences.png
-::res://Scenes/::1786553749
-Farm.tscn::PackedScene::5061218276852247778::1782576466::0::1::::<><><>0<>0<><>::uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres
-House.tscn::PackedScene::3513329046883278926::1786471074::0::1::::<><><>0<>0<><>::
-Main Menu.tscn::PackedScene::2731157728030178028::1786473220::0::1::::<><><>0<>0<><>::uid://dejt8lahh3mel::::res://Scenes/main_menu.gd<>uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres<>uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres<>uid://ovm68x2f5khj::::res://UI/Main Menu/Menu.tscn
+::res://Resources/Tilesets/::1786912215
+Environment.tres::TileSet::1648700615125201567::1786912215::0::1::::<><><>0<>0<><>::uid://cnjdilwh2tlcp::::res://Assets/Tileset/Tilled_Dirt_Wide_v2.png<>uid://cwjs7j64r0pqk::::res://Assets/Tileset/Hills.png<>uid://cgrj68o155dec::::res://Assets/Tileset/Water.png<>uid://c0dejt1mqemi2::::res://Assets/Tileset/Grass.png<>uid://bj2atkmsb7uwf::::res://Assets/Objects/Wood_Bridge.png
+House.tres::TileSet::7932582232686316957::1786912215::0::1::::<><><>0<>0<><>::uid://b55ffvfde2p1e::::res://Assets/Tileset/Wooden House.png<>uid://bq3m8tdcppe58::::res://Assets/Tileset/Wooden_House_Walls_Tilset.png<>uid://bt5hjxl1ij7j0::::res://Assets/Tileset/Wooden_House_Roof_Tilset.png<>uid://ca2rx27in1gmu::::res://Scenes/Houses/Door.tscn
+Plants and Decor.tres::TileSet::2638478664780010954::1786912215::0::1::::<><><>0<>0<><>::uid://8xinjl7uw76k::::res://Assets/Objects/Basic_Grass_Biom_things.png<>uid://yuxrusyarwuw::::res://Assets/Objects/Basic_Plants.png<>uid://dviin1o332q7y::::res://Assets/Objects/Basic_tools_and_meterials.png<>uid://wvw2k8teskf3::::res://Assets/Objects/Basic_Furniture.png<>uid://b46h8y2x6rgcv::::res://Assets/Objects/Paths.png<>uid://b7q8s21n57py7::::res://Assets/Tileset/Fences.png
+::res://Scenes/::1786559470
+Farm.tscn::PackedScene::5061218276852247778::1786559406::0::1::::<><><>0<>0<><>::uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres
+House.tscn::PackedScene::3513329046883278926::1786559470::0::1::::<><><>0<>0<><>::
+Main Menu.tscn::PackedScene::2731157728030178028::1786559470::0::1::::<><><>0<>0<><>::uid://dejt8lahh3mel::::res://Scenes/main_menu.gd<>uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres<>uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres<>uid://ovm68x2f5khj::::res://UI/Main Menu/Menu.tscn
 main_menu.gd::GDScript::7459809957564763507::1782633514::0::1::::<>Node2D<><>0<>0<><>::
-::res://Scenes/Components/::1786553710
-InteractableComponent.tscn::PackedScene::3643019483950543577::1786553710::0::1::::<><><>0<>0<><>::uid://cpq6oqxt8bvgt::::res://Scenes/Components/interactable_component.gd
-::res://Scenes/Houses/::1786553749
-Door.tscn::PackedScene::4829654296828738788::1786476563::0::1::::<><><>0<>0<><>::uid://br5x87o5ojour::::res://Scenes/Components/InteractableComponent.tscn<>uid://dq8iq8afbcttx::::res://Assets/Tileset/Doors.png
-PlayerHouse.tscn::PackedScene::6072259153569544503::1786476562::0::1::::<><><>0<>0<><>::uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres
-::res://Scenes/Test/::1786475723
-Test.tscn::PackedScene::1305910874833611225::1786475723::0::1::::<><><>0<>0<><>::uid://dejt8lahh3mel::::res://Scenes/main_menu.gd<>uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres<>uid://csrphrt1bap4r::::res://Scenes/Houses/PlayerHouse.tscn<>uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres<>uid://cyg17vdondcw8::::res://Entities/Player.tscn
-::res://Scripts/::1786553704
-::res://Scripts/Components/::1786553710
-interactable_component.gd::GDScript::5860612170723613035::1786476466::0::1::::InteractableComponent<>Area2D<><>0<>0<><>::
-door.gd::GDScript::3020691837208932001::1786553684::0::1::::<>StaticBody2D<><>0<>0<><>::
+::res://Scenes/Components/::1786559470
+InteractableComponent.tscn::PackedScene::3643019483950543577::1786559470::0::1::::<><><>0<>0<><>::uid://cpq6oqxt8bvgt::::res://Scripts/Components/interactable_component.gd
+::res://Scenes/Houses/::1786559470
+Door.tscn::PackedScene::4829654296828738788::1786559470::0::1::::<><><>0<>0<><>::uid://bjbimalmjj5ej::::res://Scripts/Components/door.gd<>uid://br5x87o5ojour::::res://Scenes/Components/InteractableComponent.tscn<>uid://dq8iq8afbcttx::::res://Assets/Tileset/Doors.png
+PlayerHouse.tscn::PackedScene::6072259153569544503::1786559470::0::1::::<><><>0<>0<><>::uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres
+::res://Scenes/Test/::1786559470
+Test.tscn::PackedScene::1305910874833611225::1786559470::0::1::::<><><>0<>0<><>::uid://dejt8lahh3mel::::res://Scenes/main_menu.gd<>uid://xqv4ge1kecep::::res://Resources/Tilesets/Environment.tres<>uid://csrphrt1bap4r::::res://Scenes/Houses/PlayerHouse.tscn<>uid://dlaup815tvf4x::::res://Resources/Tilesets/House.tres<>uid://bdudmf8v2x4eg::::res://Resources/Tilesets/Plants and Decor.tres<>uid://cyg17vdondcw8::::res://Entities/Player.tscn
+::res://Scripts/::1786559470
+::res://Scripts/Components/::1786559470
+door.gd::GDScript::3020691837208932001::1786559470::0::1::::<>StaticBody2D<><>0<>0<><>::
+interactable_component.gd::GDScript::5860612170723613035::1786559470::0::1::::InteractableComponent<>Area2D<><>0<>0<><>::
 ::res://Scripts/Events/::1783879437
 game_input_events.gd::GDScript::9134204597541640126::1783879437::0::1::::GameInputEvents<>RefCounted<><>0<>0<><>::
 ::res://Scripts/Globals/::1783875280
@@ -131,17 +132,17 @@ player.gd::GDScript::3576237384654513210::1783876145::0::1::::Player<>CharacterB
 animation_component.gd::GDScript::7009897045223876079::1783873625::0::1::::AnimationComponent<>Sprite2D<><>0<>0<><>::
 ::res://Scripts/Screens/::1783874927
 main_menu.gd::GDScript::1117230447404440259::1782634019::0::1::::<>CanvasLayer<><>0<>0<><>::
-::res://Scripts/State Machine/::1783878117
-state_machine.gd::GDScript::7967331323252112141::1783878117::0::1::::StateMachine<>Node<><>0<>0<><>::
-::res://Scripts/State Machine/States/::1786471074
-axe_state.gd::GDScript::7519272889072582465::1783880424::0::1::::<>State<><>0<>0<><>::
-base_state.gd::GDScript::8305491837650857262::1783870857::0::1::::State<>Node<><>1<>0<><>::
+::res://Scripts/State Machine/::1786559572
+state_machine.gd::GDScript::7967331323252112141::1786559572::0::1::::StateMachine<>Node<><>0<>0<><>::
+::res://Scripts/State Machine/States/::1786912532
+axe_state.gd::GDScript::7519272889072582465::1786559625::0::1::::<>State<><>0<>0<><>::
+base_state.gd::GDScript::8305491837650857262::1786559542::0::1::::State<>Node<><>1<>0<><>::
 idle_state.gd::GDScript::7987268075261356329::1783880556::0::1::::<>State<><>0<>0<><>::
-till_state.gd::GDScript::6912069982786147655::1783880424::0::1::::<>State<><>0<>0<><>::
-walk_state.gd::GDScript::1602974379181781936::1786471074::0::1::::<>State<><>0<>0<><>::
-water_state.gd::GDScript::2653389554794890784::1783880424::0::1::::<>State<><>0<>0<><>::
-::res://UI/::1786471074
-::res://UI/Main Menu/::1786471074
-Menu.tscn::PackedScene::1026781477327643391::1786471074::0::1::::<><><>0<>0<><>::uid://p6gvfkq3ifqp::::res://Scripts/Screens/main_menu.gd<>uid://l887ujbjfp1m::::res://Resources/Themes/sprout_valley_theme.tres
+till_state.gd::GDScript::6912069982786147655::1786559598::0::1::::<>State<><>0<>0<><>::
+walk_state.gd::GDScript::1602974379181781936::1786912532::0::1::::<>State<><>0<>0<><>::
+water_state.gd::GDScript::2653389554794890784::1786559598::0::1::::<>State<><>0<>0<><>::
+::res://UI/::1786559470
+::res://UI/Main Menu/::1786559470
+Menu.tscn::PackedScene::1026781477327643391::1786559470::0::1::::<><><>0<>0<><>::uid://p6gvfkq3ifqp::::res://Scripts/Screens/main_menu.gd<>uid://l887ujbjfp1m::::res://Resources/Themes/sprout_valley_theme.tres
 ::res://UI/Time and Weather/::1783876145
 TimeAndWeatherTab.tscn::PackedScene::2279118351112962582::1783876145::0::1::::<><><>0<>0<><>::
