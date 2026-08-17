@@ -3,7 +3,7 @@ extends State
 
 @export var actor: Player
 @export var sprite: AnimatedSprite2D
-@export var speed: float = 100
+@export var speed: float = 50
 
 var faced_direction: Vector2
 var primary_direction: Vector2 = Vector2.DOWN
